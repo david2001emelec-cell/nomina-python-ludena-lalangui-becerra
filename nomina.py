@@ -1,3 +1,4 @@
+import datetime  # <-- MEJORA RESTAURADA: Importación para la fecha y hora
 # ============================================================
 # SISTEMA DE NÓMINA - Programación I
 # Autor: [LUDEÑA,CARLOS,FRANKLIN]
@@ -138,6 +139,8 @@ def main():
     print(f"Empleado : {nombre}")
     print(f"Cédula   : {cedula}")
     print(f"Cargo    : {cargo}")
+    fecha_actual = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
+    print(f"Fecha    : {fecha_actual}")
     print("-" * 55)
     print("INGRESOS")
     print(f"  Sueldo base            : ${sueldo_base:>10.2f}")
