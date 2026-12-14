@@ -1,11 +1,6 @@
-import datetime
 # ============================================================
 # SISTEMA DE NÓMINA - Programación I
-<<<<<<< HEAD
-# Autor: [WILSON LUDEÑA, CARLOS LALANGUI, FRANKLIN BECERRA]
-=======
 # Autor: [LUDEÑA,CARLOS,FRANKLIN]
->>>>>>> 96022b636575c98117d2815b72fa59cfdc6b3a19
 # Descripción: Calcula el rol de pagos mensual de un empleado,
 # validando cédula ecuatoriana y aplicando descuentos de ley.
 # ============================================================
@@ -110,11 +105,13 @@ def main():
     sueldo_base = pedir_float("Sueldo base mensual (USD): ", permitir_cero=False)
     horas_extra = pedir_int("Horas extra trabajadas en el mes (0-60): ", minimo=0, maximo=60)
     bono = pedir_float("Bono adicional (USD, puede ser 0): ")
+    
     # Mejora: Comisiones por ventas
-tiene_comisiones = input("¿El empleado tiene comisiones por ventas? (S/N): ").strip().upper()
-comisiones = 0.0
-if tiene_comisiones == 'S':
-    comisiones = pedir_float("Ingrese el monto total de comisiones (USD): ")
+    tiene_comisiones = input("¿El empleado tiene comisiones por ventas? (S/N): ").strip().upper()
+    comisiones = 0.0
+    if tiene_comisiones == 'S':
+        comisiones = pedir_float("Ingrese el monto total de comisiones (USD): ")
+        
     anticipos = pedir_float("Anticipos o préstamos a descontar (USD): ")
 
     # ---------- 4.3 CÁLCULOS ----------
@@ -141,8 +138,6 @@ if tiene_comisiones == 'S':
     print(f"Empleado : {nombre}")
     print(f"Cédula   : {cedula}")
     print(f"Cargo    : {cargo}")
-    fecha_actual = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
-    print(f"Fecha    : {fecha_actual}")
     print("-" * 55)
     print("INGRESOS")
     print(f"  Sueldo base            : ${sueldo_base:>10.2f}")
