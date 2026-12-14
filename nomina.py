@@ -1,6 +1,7 @@
+import datetime
 # ============================================================
 # SISTEMA DE NÓMINA - Programación I
-# Autor: [LUDEÑA]
+# Autor: [WILSON LUDEÑA, CARLOS LALANGUI, FRANKLIN BECERRA]
 # Descripción: Calcula el rol de pagos mensual de un empleado,
 # validando cédula ecuatoriana y aplicando descuentos de ley.
 # ============================================================
@@ -131,6 +132,8 @@ def main():
     print(f"Empleado : {nombre}")
     print(f"Cédula   : {cedula}")
     print(f"Cargo    : {cargo}")
+    fecha_actual = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
+    print(f"Fecha    : {fecha_actual}")
     print("-" * 55)
     print("INGRESOS")
     print(f"  Sueldo base            : ${sueldo_base:>10.2f}")
