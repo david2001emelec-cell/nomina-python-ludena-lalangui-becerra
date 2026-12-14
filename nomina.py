@@ -1,6 +1,6 @@
 # ============================================================
 # SISTEMA DE NÓMINA - Programación I
-# Autor: [LUDEÑA]
+# Autor: [LUDEÑA,CARLOS,FRANKLIN]
 # Descripción: Calcula el rol de pagos mensual de un empleado,
 # validando cédula ecuatoriana y aplicando descuentos de ley.
 # ============================================================
@@ -105,12 +105,17 @@ def main():
     sueldo_base = pedir_float("Sueldo base mensual (USD): ", permitir_cero=False)
     horas_extra = pedir_int("Horas extra trabajadas en el mes (0-60): ", minimo=0, maximo=60)
     bono = pedir_float("Bono adicional (USD, puede ser 0): ")
+    # Mejora: Comisiones por ventas
+tiene_comisiones = input("¿El empleado tiene comisiones por ventas? (S/N): ").strip().upper()
+comisiones = 0.0
+if tiene_comisiones == 'S':
+    comisiones = pedir_float("Ingrese el monto total de comisiones (USD): ")
     anticipos = pedir_float("Anticipos o préstamos a descontar (USD): ")
 
     # ---------- 4.3 CÁLCULOS ----------
     valor_hora = sueldo_base / 240
     pago_horas_extra = horas_extra * valor_hora * 1.5
-    total_ingresos = sueldo_base + pago_horas_extra + bono
+    total_ingresos = sueldo_base + pago_horas_extra + bono + comisiones
     aporte_iess = total_ingresos * 0.0945
 
     # Validación: anticipos no pueden superar los ingresos
@@ -136,6 +141,7 @@ def main():
     print(f"  Sueldo base            : ${sueldo_base:>10.2f}")
     print(f"  Horas extra ({horas_extra:>2}h)     : ${pago_horas_extra:>10.2f}")
     print(f"  Bono adicional         : ${bono:>10.2f}")
+    print(f"  Comisiones por ventas  : ${comisiones:>10.2f}") 
     print(f"  TOTAL INGRESOS         : ${total_ingresos:>10.2f}")
     print("-" * 55)
     print("DESCUENTOS")
