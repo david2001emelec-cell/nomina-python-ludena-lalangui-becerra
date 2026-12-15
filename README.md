@@ -6,6 +6,42 @@ Sistema de nómina en Python - Actividad Integradora Unidad 2
 **Asignatura:** Programación I – Unidad 2  
 **Carrera:** Ingeniería en Redes Inteligentes y Ciberseguridad
 
+## Descripción del Proyecto
+Programa de consola que calcula el rol de pagos mensual de un empleado. Valida la cédula ecuatoriana mediante el dígito verificador, calcula horas extra, bonos, comisiones, fondo de reserva, descuentos de ley (IESS) y muestra un recibo detallado con fecha y hora.
+
+
+## Instrucciones de ejecución
+- **Windows:** `py nomina.py`
+- **macOS / Linux:** `python3 nomina.py`
+
+## Recibo generado (Ejemplo en texto)
+
+
+=======================================================
+             RECIBO DE PAGO MENSUAL
+=======================================================
+Empleado : Wilson Ludeña
+Cédula   : 0750554677
+Cargo    : Ing en redes
+Fecha    : 13/12/2026 21:39
+-------------------------------------------------------
+INGRESOS
+  Sueldo base            : $    800.00
+  Horas extra (20h)      : $    100.00
+  Bono adicional         : $     50.00
+  Comisiones por ventas  : $     20.00
+  Fondo de reserva       : $     66.64
+  TOTAL INGRESOS         : $  1,036.64
+-------------------------------------------------------
+DESCUENTOS
+  Aporte personal IESS   : $     97.96
+  Anticipos/préstamos    : $     40.00
+  TOTAL DESCUENTOS       : $    137.96
+=======================================================
+  SUELDO NETO A RECIBIR  : $    898.68
+  Clasificación          : Rango medio
+=======================================================
+
 ## Tabla de mejoras de los colaboradores
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Código de la Mejora |
