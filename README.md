@@ -7,27 +7,48 @@ Sistema de nómina en Python - Actividad Integradora Unidad 2
 **Carrera:** Ingeniería en Redes Inteligentes y Ciberseguridad
 
 ## Descripción del Proyecto
-Este programa de consola calcula el rol de pagos mensual de un empleado. Incluye validación de cédula ecuatoriana (dígito verificador), cálculo de horas extra, bonos, descuentos de ley (IESS), comisiones, fondo de reserva y genera un recibo detallado con fecha y hora.
+Programa de consola que calcula el rol de pagos mensual de un empleado. Valida la cédula ecuatoriana mediante el dígito verificador, calcula horas extra, bonos, comisiones, fondo de reserva, descuentos de ley (IESS) y muestra un recibo detallado con fecha y hora.
+
 
 ## Instrucciones de ejecución
 - **Windows:** `py nomina.py`
 - **macOS / Linux:** `python3 nomina.py`
 
-## Captura del recibo generado
-*(Aquí debes subir la imagen de tu recibo final, la de la Figura 10. Puedes arrastrarla directo a GitHub o poner el enlace).*
+<<<<<<< HEAD
+=======
+## Recibo generado (Ejemplo en texto)
+
+
+=======================================================
+             RECIBO DE PAGO MENSUAL
+=======================================================
+Empleado : Wilson Ludeña
+Cédula   : 0750554677
+Cargo    : Ing en redes
+Fecha    : 13/12/2026 21:39
+-------------------------------------------------------
+INGRESOS
+  Sueldo base            : $    800.00
+  Horas extra (20h)      : $    100.00
+  Bono adicional         : $     50.00
+  Comisiones por ventas  : $     20.00
+  Fondo de reserva       : $     66.64
+  TOTAL INGRESOS         : $  1,036.64
+-------------------------------------------------------
+DESCUENTOS
+  Aporte personal IESS   : $     97.96
+  Anticipos/préstamos    : $     40.00
+  TOTAL DESCUENTOS       : $    137.96
+=======================================================
+  SUELDO NETO A RECIBIR  : $    898.68
+  Clasificación          : Rango medio
+=======================================================
+>>>>>>> a0409c8e1c3cdf36c3513bf714cfad89b57078e3
 
 ## Tabla de mejoras de los colaboradores
 
-| Colaborador | Usuario de GitHub | Mejora realizada | Enlace al Commit |
-|-------------|-------------------|------------------|------------------|
-| Wilson Ludeña (Dueño) | david2001emelec-cell | Agrega formato de fecha y hora en el recibo |import datetime, fecha_actual = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
-    print(f"Fecha    : {fecha_actual}") |
-| Carlos Lalangui | carloslalangui | Agrega cálculo de comisiones por ventas | [ Mejora: Comisiones por ventas
-tiene_comisiones = input("¿El empleado tiene comisiones por ventas? (S/N): ").strip().upper()
-comisiones = 0.0
-if tiene_comisiones == 'S':
-    comisiones = pedir_float("Ingrese el monto total de comisiones (USD): ")
-total_ingresos = sueldo_base + pago_horas_extra + bono + comisiones 
-print(f"  Comisiones por ventas  : ${comisiones:>10.2f}") |
-| Franklin Becerra | becerrafranklin35-dev | Calcula el fondo de reserva (8.33%) | # Mejora: Cálculo del fondo de reserva (8.33%)
-fondo_reserva = sueldo_base * 0.0833|
+| Colaborador | Usuario de GitHub | Mejora realizada | Código de la Mejora |
+| :--- | :--- | :--- | :--- |
+| Wilson Ludeña (Dueño) | david2001emelec-cell | Agrega formato de fecha y hora en el recibo | `import datetime`<br>`fecha_actual = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")`<br>`print(f"Fecha : {fecha_actual}")` |
+| Carlos Lalangui | carloslalangui | Agrega cálculo de comisiones por ventas | `tiene_comisiones = input("¿Comisiones? (S/N): ").upper()`<br>`comisiones = pedir_float("Monto: ") if tiene_comisiones == 'S' else 0.0` |
+| Franklin Becerra | becerrafranklin35-dev | Calcula el fondo de reserva (8.33%) | `fondo_reserva = sueldo_base * 0.0833` |
