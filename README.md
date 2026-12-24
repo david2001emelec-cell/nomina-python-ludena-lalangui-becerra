@@ -14,14 +14,7 @@ Programa de consola que calcula el rol de pagos mensual de un empleado. Valida l
 - **Windows:** `py nomina.py`
 - **macOS / Linux:** `python3 nomina.py`
 
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
-=======
->>>>>>> a0409c8e1c3cdf36c3513bf714cfad89b57078e3
 ## Recibo generado (Ejemplo en texto)
-
-
 =======================================================
              RECIBO DE PAGO MENSUAL
 =======================================================
@@ -46,10 +39,6 @@ DESCUENTOS
   SUELDO NETO A RECIBIR  : $    898.68
   Clasificación          : Rango medio
 =======================================================
-<<<<<<< HEAD
->>>>>>> a0409c8e1c3cdf36c3513bf714cfad89b57078e3
-=======
->>>>>>> a0409c8e1c3cdf36c3513bf714cfad89b57078e3
 
 ## Tabla de mejoras de los colaboradores
 
